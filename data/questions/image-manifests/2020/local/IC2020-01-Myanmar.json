@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "version": 1,
+    "kind": "question",
+    "year": "2020",
+    "generatedAt": "2026-04-18T15:03:29.162Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 2,
+    "pdfUrl": "questions/pdfs/2020/local/IC2020-01-Myanmar.pdf",
+    "fileName": "IC2020-01-Myanmar.pdf",
+    "sourcePage": "https://myanmarexam.org/questions",
+    "sourcePageTitle": "၂၀၂၀ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်တွင်း)",
+    "title": "မြန်မာစာ"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1191,
+      "height": 1685,
+      "url": "questions/image-pages/2020/local/IC2020-01-Myanmar/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1191,
+      "height": 1685,
+      "url": "questions/image-pages/2020/local/IC2020-01-Myanmar/page-002.webp"
+    }
+  ]
+}

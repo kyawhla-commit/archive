@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "version": 1,
+    "kind": "question",
+    "year": "2016",
+    "generatedAt": "2026-04-18T15:10:45.024Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 2,
+    "pdfUrl": "questions/pdfs/2016/foreign/2016-Optional-Myanmar.pdf",
+    "fileName": "2016-Optional-Myanmar.pdf",
+    "sourcePage": "https://myanmarexam.org/questions",
+    "sourcePageTitle": "၂၀၁၆ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်ပ)",
+    "title": "စိတ်ကြိုက် မြန်မာစာ"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1124,
+      "height": 1626,
+      "url": "questions/image-pages/2016/foreign/2016-Optional-Myanmar/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1094,
+      "height": 1612,
+      "url": "questions/image-pages/2016/foreign/2016-Optional-Myanmar/page-002.webp"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "version": 1,
+    "kind": "question",
+    "year": "2020",
+    "generatedAt": "2026-04-18T15:02:39.818Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 2,
+    "pdfUrl": "questions/pdfs/2020/foreign/FC2020-03-Mathematics.pdf",
+    "fileName": "FC2020-03-Mathematics.pdf",
+    "sourcePage": "https://myanmarexam.org/questions",
+    "sourcePageTitle": "၂၀၂၀ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်ပ)",
+    "title": "သင်္ချာ"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1191,
+      "height": 1685,
+      "url": "questions/image-pages/2020/foreign/FC2020-03-Mathematics/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1191,
+      "height": 1685,
+      "url": "questions/image-pages/2020/foreign/FC2020-03-Mathematics/page-002.webp"
+    }
+  ]
+}

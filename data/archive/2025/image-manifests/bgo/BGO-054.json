@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "version": 1,
+    "year": "2025",
+    "generatedAt": "2026-04-18T12:05:04.885Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 4,
+    "pdfUrl": "pdfs/bgo/BGO-054.pdf",
+    "fileName": "BGO-054.pdf",
+    "sourcePage": "https://2025.myanmarexam.org/bgo.html",
+    "sourcePageTitle": "၂၀၂၅ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ပဲခူးတိုင်းဒေသကြီး)",
+    "title": "အထက(၁)သာယာဝတီ"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/bgo/BGO-054/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/bgo/BGO-054/page-002.webp"
+    },
+    {
+      "index": 3,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/bgo/BGO-054/page-003.webp"
+    },
+    {
+      "index": 4,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/bgo/BGO-054/page-004.webp"
+    }
+  ]
+}

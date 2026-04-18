@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "version": 1,
+    "kind": "question",
+    "year": "2017",
+    "generatedAt": "2026-04-18T15:10:24.618Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 4,
+    "pdfUrl": "questions/pdfs/2017/local/IC-05-Chemistry.pdf",
+    "fileName": "IC-05-Chemistry.pdf",
+    "sourcePage": "https://myanmarexam.org/questions",
+    "sourcePageTitle": "၂၀၁၇ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်တွင်း)",
+    "title": "ဓာတုဗေဒ"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1226,
+      "height": 2019,
+      "url": "questions/image-pages/2017/local/IC-05-Chemistry/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1226,
+      "height": 2019,
+      "url": "questions/image-pages/2017/local/IC-05-Chemistry/page-002.webp"
+    },
+    {
+      "index": 3,
+      "width": 1226,
+      "height": 2018,
+      "url": "questions/image-pages/2017/local/IC-05-Chemistry/page-003.webp"
+    },
+    {
+      "index": 4,
+      "width": 1225,
+      "height": 2016,
+      "url": "questions/image-pages/2017/local/IC-05-Chemistry/page-004.webp"
+    }
+  ]
+}

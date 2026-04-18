@@ -1,0 +1,206 @@
+{
+  "metadata": {
+    "year": "2024",
+    "sourceUrl": "https://2024.myanmarexam.org/",
+    "scrapedAt": "2026-04-17T17:02:02.520Z",
+    "resultCount": 760,
+    "pagesVisited": 16,
+    "maxCrawlDepth": 1
+  },
+  "regions": [
+    {
+      "slug": "home",
+      "name": "နိုင်ငံခြား",
+      "sourcePage": "https://2024.myanmarexam.org/",
+      "resultCount": 1,
+      "dataFile": "regions/home.json"
+    },
+    {
+      "slug": "ygn",
+      "name": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ရန်ကုန်တိုင်းဒေသကြီး)",
+      "sourcePage": "https://2024.myanmarexam.org/ygn.html",
+      "resultCount": 61,
+      "dataFile": "regions/ygn.json"
+    },
+    {
+      "slug": "mdy",
+      "name": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (မန္တလေးတိုင်းဒေသကြီး)",
+      "sourcePage": "https://2024.myanmarexam.org/mdy.html",
+      "resultCount": 65,
+      "dataFile": "regions/mdy.json"
+    },
+    {
+      "slug": "npw",
+      "name": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (နေပြည်တော်)",
+      "sourcePage": "https://2024.myanmarexam.org/npw.html",
+      "resultCount": 46,
+      "dataFile": "regions/npw.json"
+    },
+    {
+      "slug": "ayy",
+      "name": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ဧရာဝတီတိုင်းဒေသကြီး)",
+      "sourcePage": "https://2024.myanmarexam.org/ayy.html",
+      "resultCount": 230,
+      "dataFile": "regions/ayy.json"
+    },
+    {
+      "slug": "sgg",
+      "name": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (စစ်ကိုင်းတိုင်းဒေသကြီး)",
+      "sourcePage": "https://2024.myanmarexam.org/sgg.html",
+      "resultCount": 35,
+      "dataFile": "regions/sgg.json"
+    },
+    {
+      "slug": "mgy",
+      "name": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (မကွေးတိုင်းဒေသကြီး)",
+      "sourcePage": "https://2024.myanmarexam.org/mgy.html",
+      "resultCount": 43,
+      "dataFile": "regions/mgy.json"
+    },
+    {
+      "slug": "bgo",
+      "name": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ပဲခူးတိုင်းဒေသကြီး)",
+      "sourcePage": "https://2024.myanmarexam.org/bgo.html",
+      "resultCount": 79,
+      "dataFile": "regions/bgo.json"
+    },
+    {
+      "slug": "tni",
+      "name": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (တနင်္သာရီတိုင်းဒေသကြီး)",
+      "sourcePage": "https://2024.myanmarexam.org/tni.html",
+      "resultCount": 16,
+      "dataFile": "regions/tni.json"
+    },
+    {
+      "slug": "kcn",
+      "name": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ကချင်ပြည်နယ်)",
+      "sourcePage": "https://2024.myanmarexam.org/kcn.html",
+      "resultCount": 21,
+      "dataFile": "regions/kcn.json"
+    },
+    {
+      "slug": "kyn",
+      "name": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ကရင်ပြည်နယ်)",
+      "sourcePage": "https://2024.myanmarexam.org/kyn.html",
+      "resultCount": 9,
+      "dataFile": "regions/kyn.json"
+    },
+    {
+      "slug": "chn",
+      "name": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ချင်းပြည်နယ်)",
+      "sourcePage": "https://2024.myanmarexam.org/chn.html",
+      "resultCount": 7,
+      "dataFile": "regions/chn.json"
+    },
+    {
+      "slug": "mon",
+      "name": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (မွန်ပြည်နယ်)",
+      "sourcePage": "https://2024.myanmarexam.org/mon.html",
+      "resultCount": 15,
+      "dataFile": "regions/mon.json"
+    },
+    {
+      "slug": "rke",
+      "name": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ရခိုင်ပြည်နယ်)",
+      "sourcePage": "https://2024.myanmarexam.org/rke.html",
+      "resultCount": 41,
+      "dataFile": "regions/rke.json"
+    },
+    {
+      "slug": "shn",
+      "name": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ရှမ်းပြည်နယ်)",
+      "sourcePage": "https://2024.myanmarexam.org/shn.html",
+      "resultCount": 79,
+      "dataFile": "regions/shn.json"
+    },
+    {
+      "slug": "special",
+      "name": "အထူးအစီအစဉ်ဖြင့် ကျင်းပသည့် ၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း",
+      "sourcePage": "https://2024.myanmarexam.org/special.html",
+      "resultCount": 12,
+      "dataFile": "regions/special.json"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://2024.myanmarexam.org/",
+      "title": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း",
+      "resultCount": 1
+    },
+    {
+      "url": "https://2024.myanmarexam.org/ygn.html",
+      "title": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ရန်ကုန်တိုင်းဒေသကြီး)",
+      "resultCount": 61
+    },
+    {
+      "url": "https://2024.myanmarexam.org/mdy.html",
+      "title": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (မန္တလေးတိုင်းဒေသကြီး)",
+      "resultCount": 65
+    },
+    {
+      "url": "https://2024.myanmarexam.org/npw.html",
+      "title": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (နေပြည်တော်)",
+      "resultCount": 46
+    },
+    {
+      "url": "https://2024.myanmarexam.org/ayy.html",
+      "title": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ဧရာဝတီတိုင်းဒေသကြီး)",
+      "resultCount": 230
+    },
+    {
+      "url": "https://2024.myanmarexam.org/sgg.html",
+      "title": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (စစ်ကိုင်းတိုင်းဒေသကြီး)",
+      "resultCount": 35
+    },
+    {
+      "url": "https://2024.myanmarexam.org/mgy.html",
+      "title": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (မကွေးတိုင်းဒေသကြီး)",
+      "resultCount": 43
+    },
+    {
+      "url": "https://2024.myanmarexam.org/bgo.html",
+      "title": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ပဲခူးတိုင်းဒေသကြီး)",
+      "resultCount": 79
+    },
+    {
+      "url": "https://2024.myanmarexam.org/tni.html",
+      "title": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (တနင်္သာရီတိုင်းဒေသကြီး)",
+      "resultCount": 16
+    },
+    {
+      "url": "https://2024.myanmarexam.org/kcn.html",
+      "title": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ကချင်ပြည်နယ်)",
+      "resultCount": 21
+    },
+    {
+      "url": "https://2024.myanmarexam.org/kyn.html",
+      "title": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ကရင်ပြည်နယ်)",
+      "resultCount": 9
+    },
+    {
+      "url": "https://2024.myanmarexam.org/chn.html",
+      "title": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ချင်းပြည်နယ်)",
+      "resultCount": 7
+    },
+    {
+      "url": "https://2024.myanmarexam.org/mon.html",
+      "title": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (မွန်ပြည်နယ်)",
+      "resultCount": 15
+    },
+    {
+      "url": "https://2024.myanmarexam.org/rke.html",
+      "title": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ရခိုင်ပြည်နယ်)",
+      "resultCount": 41
+    },
+    {
+      "url": "https://2024.myanmarexam.org/shn.html",
+      "title": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ရှမ်းပြည်နယ်)",
+      "resultCount": 79
+    },
+    {
+      "url": "https://2024.myanmarexam.org/special.html",
+      "title": "အထူးအစီအစဉ်ဖြင့် ကျင်းပသည့် ၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း",
+      "resultCount": 12
+    }
+  ]
+}

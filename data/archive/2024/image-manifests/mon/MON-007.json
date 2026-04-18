@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "version": 1,
+    "year": "2024",
+    "generatedAt": "2026-04-18T13:05:44.587Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 2,
+    "pdfUrl": "pdfs/mon/MON-007.pdf",
+    "fileName": "MON-007.pdf",
+    "sourcePage": "https://2024.myanmarexam.org/mon.html",
+    "sourcePageTitle": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (မွန်ပြည်နယ်)",
+    "title": "​ရေး"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/mon/MON-007/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/mon/MON-007/page-002.webp"
+    }
+  ]
+}

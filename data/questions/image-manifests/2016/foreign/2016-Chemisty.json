@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "version": 1,
+    "kind": "question",
+    "year": "2016",
+    "generatedAt": "2026-04-18T15:10:47.912Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 4,
+    "pdfUrl": "questions/pdfs/2016/foreign/2016-Chemisty.pdf",
+    "fileName": "2016-Chemisty.pdf",
+    "sourcePage": "https://myanmarexam.org/questions",
+    "sourcePageTitle": "၂၀၁၆ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်ပ)",
+    "title": "ဓာတုဗေဒ"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1120,
+      "height": 1631,
+      "url": "questions/image-pages/2016/foreign/2016-Chemisty/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1146,
+      "height": 1649,
+      "url": "questions/image-pages/2016/foreign/2016-Chemisty/page-002.webp"
+    },
+    {
+      "index": 3,
+      "width": 1109,
+      "height": 1649,
+      "url": "questions/image-pages/2016/foreign/2016-Chemisty/page-003.webp"
+    },
+    {
+      "index": 4,
+      "width": 1113,
+      "height": 1631,
+      "url": "questions/image-pages/2016/foreign/2016-Chemisty/page-004.webp"
+    }
+  ]
+}

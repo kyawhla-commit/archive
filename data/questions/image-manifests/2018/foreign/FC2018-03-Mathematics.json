@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "version": 1,
+    "kind": "question",
+    "year": "2018",
+    "generatedAt": "2026-04-18T15:05:19.634Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 4,
+    "pdfUrl": "questions/pdfs/2018/foreign/FC2018-03-Mathematics.pdf",
+    "fileName": "FC2018-03-Mathematics.pdf",
+    "sourcePage": "https://myanmarexam.org/questions",
+    "sourcePageTitle": "၂၀၁၈ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်ပ)",
+    "title": "သင်္ချာ"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1163,
+      "height": 1605,
+      "url": "questions/image-pages/2018/foreign/FC2018-03-Mathematics/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1165,
+      "height": 1662,
+      "url": "questions/image-pages/2018/foreign/FC2018-03-Mathematics/page-002.webp"
+    },
+    {
+      "index": 3,
+      "width": 1163,
+      "height": 1636,
+      "url": "questions/image-pages/2018/foreign/FC2018-03-Mathematics/page-003.webp"
+    },
+    {
+      "index": 4,
+      "width": 1163,
+      "height": 1613,
+      "url": "questions/image-pages/2018/foreign/FC2018-03-Mathematics/page-004.webp"
+    }
+  ]
+}

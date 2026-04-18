@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "version": 1,
+    "kind": "question",
+    "year": "2016",
+    "generatedAt": "2026-04-18T15:11:19.056Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 3,
+    "pdfUrl": "questions/pdfs/2016/local/2016-Geo-IC.pdf",
+    "fileName": "2016-Geo-IC.pdf",
+    "sourcePage": "https://myanmarexam.org/questions",
+    "sourcePageTitle": "၂၀၁၆ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်တွင်း)",
+    "title": "ပထဝီဝင်"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1121,
+      "height": 1540,
+      "url": "questions/image-pages/2016/local/2016-Geo-IC/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1137,
+      "height": 1596,
+      "url": "questions/image-pages/2016/local/2016-Geo-IC/page-002.webp"
+    },
+    {
+      "index": 3,
+      "width": 1079,
+      "height": 1621,
+      "url": "questions/image-pages/2016/local/2016-Geo-IC/page-003.webp"
+    }
+  ]
+}

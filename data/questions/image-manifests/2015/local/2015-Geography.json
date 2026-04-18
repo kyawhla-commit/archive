@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "version": 1,
+    "kind": "question",
+    "year": "2015",
+    "generatedAt": "2026-04-18T15:11:40.108Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 3,
+    "pdfUrl": "questions/pdfs/2015/local/2015-Geography.pdf",
+    "fileName": "2015-Geography.pdf",
+    "sourcePage": "https://myanmarexam.org/questions?page=1",
+    "sourcePageTitle": "၂၀၁၅ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်တွင်း)",
+    "title": "ပထဝီဝင်"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1190,
+      "height": 1680,
+      "url": "questions/image-pages/2015/local/2015-Geography/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1190,
+      "height": 1680,
+      "url": "questions/image-pages/2015/local/2015-Geography/page-002.webp"
+    },
+    {
+      "index": 3,
+      "width": 1190,
+      "height": 1680,
+      "url": "questions/image-pages/2015/local/2015-Geography/page-003.webp"
+    }
+  ]
+}

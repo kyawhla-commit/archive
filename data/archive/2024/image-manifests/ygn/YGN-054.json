@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "version": 1,
+    "year": "2024",
+    "generatedAt": "2026-04-18T12:53:00.900Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 2,
+    "pdfUrl": "pdfs/ygn/YGN-054.pdf",
+    "fileName": "YGN-054.pdf",
+    "sourcePage": "https://2024.myanmarexam.org/ygn.html",
+    "sourcePageTitle": "၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ရန်ကုန်တိုင်းဒေသကြီး)",
+    "title": "အလုံ"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1191,
+      "height": 1684,
+      "url": "image-pages/ygn/YGN-054/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1191,
+      "height": 1684,
+      "url": "image-pages/ygn/YGN-054/page-002.webp"
+    }
+  ]
+}

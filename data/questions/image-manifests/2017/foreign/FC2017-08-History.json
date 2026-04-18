@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "version": 1,
+    "kind": "question",
+    "year": "2017",
+    "generatedAt": "2026-04-18T15:10:07.804Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 4,
+    "pdfUrl": "questions/pdfs/2017/foreign/FC2017-08-History.pdf",
+    "fileName": "FC2017-08-History.pdf",
+    "sourcePage": "https://myanmarexam.org/questions",
+    "sourcePageTitle": "၂၀၁၇ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်ပ)",
+    "title": "သမိုင်း"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1228,
+      "height": 2022,
+      "url": "questions/image-pages/2017/foreign/FC2017-08-History/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1227,
+      "height": 2019,
+      "url": "questions/image-pages/2017/foreign/FC2017-08-History/page-002.webp"
+    },
+    {
+      "index": 3,
+      "width": 1228,
+      "height": 2022,
+      "url": "questions/image-pages/2017/foreign/FC2017-08-History/page-003.webp"
+    },
+    {
+      "index": 4,
+      "width": 1226,
+      "height": 2019,
+      "url": "questions/image-pages/2017/foreign/FC2017-08-History/page-004.webp"
+    }
+  ]
+}

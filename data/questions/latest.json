@@ -1,0 +1,140 @@
+{
+  "metadata": {
+    "sourcePages": [
+      "https://myanmarexam.org/questions",
+      "https://myanmarexam.org/questions?page=1"
+    ],
+    "scrapedAt": "2026-04-17T17:46:28.986Z",
+    "yearCount": 6,
+    "questionCount": 117,
+    "mirroredCount": 117
+  },
+  "years": [
+    {
+      "year": "2020",
+      "dataFile": "questions/years/2020.json",
+      "groupCount": 2,
+      "questionCount": 20,
+      "mirroredCount": 20,
+      "groups": [
+        {
+          "kind": "foreign",
+          "label": "ပြည်ပ",
+          "title": "၂၀၂၀ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်ပ)",
+          "questionCount": 10
+        },
+        {
+          "kind": "local",
+          "label": "ပြည်တွင်း",
+          "title": "၂၀၂၀ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်တွင်း)",
+          "questionCount": 10
+        }
+      ]
+    },
+    {
+      "year": "2019",
+      "dataFile": "questions/years/2019.json",
+      "groupCount": 2,
+      "questionCount": 20,
+      "mirroredCount": 20,
+      "groups": [
+        {
+          "kind": "foreign",
+          "label": "ပြည်ပ",
+          "title": "၂၀၁၉ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်ပ)",
+          "questionCount": 10
+        },
+        {
+          "kind": "local",
+          "label": "ပြည်တွင်း",
+          "title": "၂၀၁၉ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်တွင်း)",
+          "questionCount": 10
+        }
+      ]
+    },
+    {
+      "year": "2018",
+      "dataFile": "questions/years/2018.json",
+      "groupCount": 2,
+      "questionCount": 19,
+      "mirroredCount": 19,
+      "groups": [
+        {
+          "kind": "foreign",
+          "label": "ပြည်ပ",
+          "title": "၂၀၁၈ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်ပ)",
+          "questionCount": 9
+        },
+        {
+          "kind": "local",
+          "label": "ပြည်တွင်း",
+          "title": "၂၀၁၈ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်တွင်း)",
+          "questionCount": 10
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "dataFile": "questions/years/2017.json",
+      "groupCount": 2,
+      "questionCount": 19,
+      "mirroredCount": 19,
+      "groups": [
+        {
+          "kind": "foreign",
+          "label": "ပြည်ပ",
+          "title": "၂၀၁၇ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်ပ)",
+          "questionCount": 10
+        },
+        {
+          "kind": "local",
+          "label": "ပြည်တွင်း",
+          "title": "၂၀၁၇ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်တွင်း)",
+          "questionCount": 9
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "dataFile": "questions/years/2016.json",
+      "groupCount": 2,
+      "questionCount": 20,
+      "mirroredCount": 20,
+      "groups": [
+        {
+          "kind": "foreign",
+          "label": "ပြည်ပ",
+          "title": "၂၀၁၆ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်ပ)",
+          "questionCount": 10
+        },
+        {
+          "kind": "local",
+          "label": "ပြည်တွင်း",
+          "title": "၂၀၁၆ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်တွင်း)",
+          "questionCount": 10
+        }
+      ]
+    },
+    {
+      "year": "2015",
+      "dataFile": "questions/years/2015.json",
+      "groupCount": 2,
+      "questionCount": 19,
+      "mirroredCount": 19,
+      "groups": [
+        {
+          "kind": "local",
+          "label": "ပြည်တွင်း",
+          "title": "၂၀၁၅ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်တွင်း)",
+          "questionCount": 10
+        },
+        {
+          "kind": "foreign",
+          "label": "ပြည်ပ",
+          "title": "၂၀၁၅ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်ပ)",
+          "questionCount": 9
+        }
+      ]
+    }
+  ]
+}

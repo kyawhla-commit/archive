@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "version": 1,
+    "kind": "question",
+    "year": "2016",
+    "generatedAt": "2026-04-18T15:10:54.534Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 4,
+    "pdfUrl": "questions/pdfs/2016/foreign/2016-History.pdf",
+    "fileName": "2016-History.pdf",
+    "sourcePage": "https://myanmarexam.org/questions",
+    "sourcePageTitle": "၂၀၁၆ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်ပ)",
+    "title": "သမိုင်း"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1127,
+      "height": 1626,
+      "url": "questions/image-pages/2016/foreign/2016-History/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1113,
+      "height": 1611,
+      "url": "questions/image-pages/2016/foreign/2016-History/page-002.webp"
+    },
+    {
+      "index": 3,
+      "width": 1073,
+      "height": 1583,
+      "url": "questions/image-pages/2016/foreign/2016-History/page-003.webp"
+    },
+    {
+      "index": 4,
+      "width": 1076,
+      "height": 1602,
+      "url": "questions/image-pages/2016/foreign/2016-History/page-004.webp"
+    }
+  ]
+}

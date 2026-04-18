@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "version": 1,
+    "kind": "question",
+    "year": "2019",
+    "generatedAt": "2026-04-18T15:04:47.036Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 3,
+    "pdfUrl": "questions/pdfs/2019/local/IC2019-07-Geography.pdf",
+    "fileName": "IC2019-07-Geography.pdf",
+    "sourcePage": "https://myanmarexam.org/questions",
+    "sourcePageTitle": "၂၀၁၉ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်တွင်း)",
+    "title": "ပထဝီဝင်"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1191,
+      "height": 1685,
+      "url": "questions/image-pages/2019/local/IC2019-07-Geography/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1191,
+      "height": 1685,
+      "url": "questions/image-pages/2019/local/IC2019-07-Geography/page-002.webp"
+    },
+    {
+      "index": 3,
+      "width": 1191,
+      "height": 1685,
+      "url": "questions/image-pages/2019/local/IC2019-07-Geography/page-003.webp"
+    }
+  ]
+}

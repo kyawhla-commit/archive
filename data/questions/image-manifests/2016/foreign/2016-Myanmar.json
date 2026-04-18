@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "version": 1,
+    "kind": "question",
+    "year": "2016",
+    "generatedAt": "2026-04-18T15:10:37.638Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 2,
+    "pdfUrl": "questions/pdfs/2016/foreign/2016-Myanmar.pdf",
+    "fileName": "2016-Myanmar.pdf",
+    "sourcePage": "https://myanmarexam.org/questions",
+    "sourcePageTitle": "၂၀၁၆ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်ပ)",
+    "title": "မြန်မာစာ"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1165,
+      "height": 1646,
+      "url": "questions/image-pages/2016/foreign/2016-Myanmar/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1142,
+      "height": 1619,
+      "url": "questions/image-pages/2016/foreign/2016-Myanmar/page-002.webp"
+    }
+  ]
+}

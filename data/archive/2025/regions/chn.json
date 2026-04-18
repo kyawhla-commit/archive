@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "year": "2025",
+    "sourceUrl": "https://2025.myanmarexam.org/",
+    "scrapedAt": "2026-04-18T06:48:59.082Z",
+    "resultCount": 2,
+    "pagesVisited": 16,
+    "maxCrawlDepth": 1,
+    "regionSlug": "chn",
+    "regionName": "၂၀၂၅ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ချင်းပြည်နယ်)",
+    "sourcePage": "https://2025.myanmarexam.org/chn.html"
+  },
+  "results": [
+    {
+      "name": "ဟားခါး",
+      "url": "pdfs/chn/CHN-001.pdf",
+      "fileName": "CHN-001.pdf",
+      "serialNo": "၁",
+      "examCode": "ခဟခ",
+      "examCenter": "အထက(၁)ဟားခါး",
+      "township": "ဟားခါး",
+      "district": "ဟားခါး",
+      "sourcePage": "https://2025.myanmarexam.org/chn.html",
+      "sourcePageTitle": "၂၀၂၅ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ချင်းပြည်နယ်)",
+      "imageManifest": "image-manifests/chn/CHN-001.json",
+      "imagePageCount": 2
+    },
+    {
+      "name": "တီးတိန်",
+      "url": "pdfs/chn/CHN-002.pdf",
+      "fileName": "CHN-002.pdf",
+      "serialNo": "၂",
+      "examCode": "ခတတ",
+      "examCenter": "အထက(၁)တီးတိန်",
+      "township": "တီးတိန်",
+      "district": "တီးတိန်",
+      "sourcePage": "https://2025.myanmarexam.org/chn.html",
+      "sourcePageTitle": "၂၀၂၅ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ချင်းပြည်နယ်)",
+      "imageManifest": "image-manifests/chn/CHN-002.json",
+      "imagePageCount": 3
+    }
+  ]
+}

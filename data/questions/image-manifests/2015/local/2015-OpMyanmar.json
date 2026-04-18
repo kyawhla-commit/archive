@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "version": 1,
+    "kind": "question",
+    "year": "2015",
+    "generatedAt": "2026-04-18T15:11:28.868Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 2,
+    "pdfUrl": "questions/pdfs/2015/local/2015-OpMyanmar.pdf",
+    "fileName": "2015-OpMyanmar.pdf",
+    "sourcePage": "https://myanmarexam.org/questions?page=1",
+    "sourcePageTitle": "၂၀၁၅ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်တွင်း)",
+    "title": "စိတ်ကြိုက် မြန်မာစာ"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1190,
+      "height": 1683,
+      "url": "questions/image-pages/2015/local/2015-OpMyanmar/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1190,
+      "height": 1683,
+      "url": "questions/image-pages/2015/local/2015-OpMyanmar/page-002.webp"
+    }
+  ]
+}

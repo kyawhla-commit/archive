@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "version": 1,
+    "kind": "question",
+    "year": "2016",
+    "generatedAt": "2026-04-18T15:10:52.634Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 4,
+    "pdfUrl": "questions/pdfs/2016/foreign/2016-Biology.pdf",
+    "fileName": "2016-Biology.pdf",
+    "sourcePage": "https://myanmarexam.org/questions",
+    "sourcePageTitle": "၂၀၁၆ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်ပ)",
+    "title": "ဇီဝဗေဒ"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1102,
+      "height": 1633,
+      "url": "questions/image-pages/2016/foreign/2016-Biology/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1079,
+      "height": 1604,
+      "url": "questions/image-pages/2016/foreign/2016-Biology/page-002.webp"
+    },
+    {
+      "index": 3,
+      "width": 1109,
+      "height": 1618,
+      "url": "questions/image-pages/2016/foreign/2016-Biology/page-003.webp"
+    },
+    {
+      "index": 4,
+      "width": 1090,
+      "height": 1633,
+      "url": "questions/image-pages/2016/foreign/2016-Biology/page-004.webp"
+    }
+  ]
+}

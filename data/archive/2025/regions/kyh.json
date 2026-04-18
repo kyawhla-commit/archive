@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "year": "2025",
+    "sourceUrl": "https://2025.myanmarexam.org/",
+    "scrapedAt": "2026-04-18T06:48:59.082Z",
+    "resultCount": 1,
+    "pagesVisited": 16,
+    "maxCrawlDepth": 1,
+    "regionSlug": "kyh",
+    "regionName": "လွိုင်ကော်",
+    "sourcePage": "https://2025.myanmarexam.org/kyh.html"
+  },
+  "results": [
+    {
+      "name": "လွိုင်ကော်",
+      "url": "pdfs/kyh/KYH-001.pdf",
+      "fileName": "KYH-001.pdf",
+      "serialNo": "၁",
+      "examCode": "ယလက",
+      "examCenter": "အထက(၁)လွိုင်ကော်",
+      "township": "လွိုင်ကော်",
+      "district": "လွိုင်ကော်",
+      "sourcePage": "https://2025.myanmarexam.org/kyh.html",
+      "sourcePageTitle": "၂၀၂၅ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ကယားပြည်နယ်)",
+      "imageManifest": "image-manifests/kyh/KYH-001.json",
+      "imagePageCount": 3
+    }
+  ]
+}

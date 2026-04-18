@@ -1,0 +1,159 @@
+{
+  "metadata": {
+    "year": "2024",
+    "sourceUrl": "https://2024.myanmarexam.org/",
+    "scrapedAt": "2026-04-17T17:02:02.520Z",
+    "resultCount": 12,
+    "pagesVisited": 16,
+    "maxCrawlDepth": 1,
+    "regionSlug": "special",
+    "regionName": "အထူးအစီအစဉ်ဖြင့် ကျင်းပသည့် ၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း",
+    "sourcePage": "https://2024.myanmarexam.org/special.html"
+  },
+  "results": [
+    {
+      "name": "အထက(၁၄)နေပြည်တော်",
+      "url": "pdfs/special/SME-001.pdf",
+      "fileName": "SME-001.pdf",
+      "serialNo": "၁",
+      "examCode": null,
+      "examCenter": "အထက(၁၄)နေပြည်တော်",
+      "sourcePage": "https://2024.myanmarexam.org/special.html",
+      "sourcePageTitle": "အထူးအစီအစဉ်ဖြင့် ကျင်းပသည့် ၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း",
+      "imageManifest": "image-manifests/special/SME-001.json",
+      "imagePageCount": 1
+    },
+    {
+      "name": "အထက(၈)မန္တလေး",
+      "url": "pdfs/special/SME-002.pdf",
+      "fileName": "SME-002.pdf",
+      "serialNo": "၂",
+      "examCode": null,
+      "examCenter": "အထက(၈)မန္တလေး",
+      "sourcePage": "https://2024.myanmarexam.org/special.html",
+      "sourcePageTitle": "အထူးအစီအစဉ်ဖြင့် ကျင်းပသည့် ၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း",
+      "imageManifest": "image-manifests/special/SME-002.json",
+      "imagePageCount": 1
+    },
+    {
+      "name": "အထက(၂)ပြင်ဦးလွင်",
+      "url": "pdfs/special/SME-003.pdf",
+      "fileName": "SME-003.pdf",
+      "serialNo": "၃",
+      "examCode": null,
+      "examCenter": "အထက(၂)ပြင်ဦးလွင်",
+      "sourcePage": "https://2024.myanmarexam.org/special.html",
+      "sourcePageTitle": "အထူးအစီအစဉ်ဖြင့် ကျင်းပသည့် ၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း",
+      "imageManifest": "image-manifests/special/SME-003.json",
+      "imagePageCount": 1
+    },
+    {
+      "name": "အထက(၁)မိတ္ထီလာ",
+      "url": "pdfs/special/SME-004.pdf",
+      "fileName": "SME-004.pdf",
+      "serialNo": "၄",
+      "examCode": null,
+      "examCenter": "အထက(၁)မိတ္ထီလာ",
+      "sourcePage": "https://2024.myanmarexam.org/special.html",
+      "sourcePageTitle": "အထူးအစီအစဉ်ဖြင့် ကျင်းပသည့် ၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း",
+      "imageManifest": "image-manifests/special/SME-004.json",
+      "imagePageCount": 1
+    },
+    {
+      "name": "အထက(၂)မုံရွာ",
+      "url": "pdfs/special/SME-005.pdf",
+      "fileName": "SME-005.pdf",
+      "serialNo": "၅",
+      "examCode": null,
+      "examCenter": "အထက(၂)မုံရွာ",
+      "sourcePage": "https://2024.myanmarexam.org/special.html",
+      "sourcePageTitle": "အထူးအစီအစဉ်ဖြင့် ကျင်းပသည့် ၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း",
+      "imageManifest": "image-manifests/special/SME-005.json",
+      "imagePageCount": 1
+    },
+    {
+      "name": "အထက(၂)မတူပီ",
+      "url": "pdfs/special/SME-006.pdf",
+      "fileName": "SME-006.pdf",
+      "serialNo": "၆",
+      "examCode": null,
+      "examCenter": "အထက(၂)မတူပီ",
+      "sourcePage": "https://2024.myanmarexam.org/special.html",
+      "sourcePageTitle": "အထူးအစီအစဉ်ဖြင့် ကျင်းပသည့် ၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း",
+      "imageManifest": "image-manifests/special/SME-006.json",
+      "imagePageCount": 1
+    },
+    {
+      "name": "အထက(၉)မြစ်ကြီးနား",
+      "url": "pdfs/special/SME-007.pdf",
+      "fileName": "SME-007.pdf",
+      "serialNo": "၇",
+      "examCode": null,
+      "examCenter": "အထက(၉)မြစ်ကြီးနား",
+      "sourcePage": "https://2024.myanmarexam.org/special.html",
+      "sourcePageTitle": "အထူးအစီအစဉ်ဖြင့် ကျင်းပသည့် ၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း",
+      "imageManifest": "image-manifests/special/SME-007.json",
+      "imagePageCount": 1
+    },
+    {
+      "name": "အထက(၈)လားရှိုး",
+      "url": "pdfs/special/SME-008.pdf",
+      "fileName": "SME-008.pdf",
+      "serialNo": "၈",
+      "examCode": null,
+      "examCenter": "အထက(၈)လားရှိုး",
+      "sourcePage": "https://2024.myanmarexam.org/special.html",
+      "sourcePageTitle": "အထူးအစီအစဉ်ဖြင့် ကျင်းပသည့် ၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း",
+      "imageManifest": "image-manifests/special/SME-008.json",
+      "imagePageCount": 1
+    },
+    {
+      "name": "အထက(၃)တောင်ကြီး",
+      "url": "pdfs/special/SME-009.pdf",
+      "fileName": "SME-009.pdf",
+      "serialNo": "၉",
+      "examCode": null,
+      "examCenter": "အထက(၃)တောင်ကြီး",
+      "sourcePage": "https://2024.myanmarexam.org/special.html",
+      "sourcePageTitle": "အထူးအစီအစဉ်ဖြင့် ကျင်းပသည့် ၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း",
+      "imageManifest": "image-manifests/special/SME-009.json",
+      "imagePageCount": 1
+    },
+    {
+      "name": "အထက(၄)စစ်တွေ",
+      "url": "pdfs/special/SME-010.pdf",
+      "fileName": "SME-010.pdf",
+      "serialNo": "၁၀",
+      "examCode": null,
+      "examCenter": "အထက(၄)စစ်တွေ",
+      "sourcePage": "https://2024.myanmarexam.org/special.html",
+      "sourcePageTitle": "အထူးအစီအစဉ်ဖြင့် ကျင်းပသည့် ၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း",
+      "imageManifest": "image-manifests/special/SME-010.json",
+      "imagePageCount": 3
+    },
+    {
+      "name": "အထက(၁)ကြည့်မြင်တိုင်",
+      "url": "pdfs/special/SME-011.pdf",
+      "fileName": "SME-011.pdf",
+      "serialNo": "၁၁",
+      "examCode": null,
+      "examCenter": "အထက(၁)ကြည့်မြင်တိုင်",
+      "sourcePage": "https://2024.myanmarexam.org/special.html",
+      "sourcePageTitle": "အထူးအစီအစဉ်ဖြင့် ကျင်းပသည့် ၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း",
+      "imageManifest": "image-manifests/special/SME-011.json",
+      "imagePageCount": 1
+    },
+    {
+      "name": "အထက(၁)တောင်ငူ",
+      "url": "pdfs/special/SME-012.pdf",
+      "fileName": "SME-012.pdf",
+      "serialNo": "၁၂",
+      "examCode": null,
+      "examCenter": "အထက(၁)တောင်ငူ",
+      "sourcePage": "https://2024.myanmarexam.org/special.html",
+      "sourcePageTitle": "အထူးအစီအစဉ်ဖြင့် ကျင်းပသည့် ၂၀၂၄ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း",
+      "imageManifest": "image-manifests/special/SME-012.json",
+      "imagePageCount": 1
+    }
+  ]
+}

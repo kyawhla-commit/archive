@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "version": 1,
+    "kind": "question",
+    "year": "2018",
+    "generatedAt": "2026-04-18T15:09:50.252Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 2,
+    "pdfUrl": "questions/pdfs/2018/local/LC2018-10-Optional-Myanmar.pdf",
+    "fileName": "LC2018-10-Optional-Myanmar.pdf",
+    "sourcePage": "https://myanmarexam.org/questions",
+    "sourcePageTitle": "၂၀၁၈ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်တွင်း)",
+    "title": "စိတ်ကြိုက် မြန်မာစာ"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1191,
+      "height": 1685,
+      "url": "questions/image-pages/2018/local/LC2018-10-Optional-Myanmar/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1191,
+      "height": 1685,
+      "url": "questions/image-pages/2018/local/LC2018-10-Optional-Myanmar/page-002.webp"
+    }
+  ]
+}

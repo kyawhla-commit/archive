@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "version": 1,
+    "kind": "question",
+    "year": "2018",
+    "generatedAt": "2026-04-18T15:09:37.836Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 4,
+    "pdfUrl": "questions/pdfs/2018/local/LC2018-09-Economics.pdf",
+    "fileName": "LC2018-09-Economics.pdf",
+    "sourcePage": "https://myanmarexam.org/questions",
+    "sourcePageTitle": "၂၀၁၈ ခုနှစ် တက္ကသိုလ်ဝင်စာမေးပွဲ မေးခွန်းဟောင်းများ (ပြည်တွင်း)",
+    "title": "ဘောဂဗေဒ"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1121,
+      "height": 1638,
+      "url": "questions/image-pages/2018/local/LC2018-09-Economics/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1056,
+      "height": 1643,
+      "url": "questions/image-pages/2018/local/LC2018-09-Economics/page-002.webp"
+    },
+    {
+      "index": 3,
+      "width": 1121,
+      "height": 1629,
+      "url": "questions/image-pages/2018/local/LC2018-09-Economics/page-003.webp"
+    },
+    {
+      "index": 4,
+      "width": 1128,
+      "height": 1641,
+      "url": "questions/image-pages/2018/local/LC2018-09-Economics/page-004.webp"
+    }
+  ]
+}
